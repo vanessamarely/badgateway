@@ -1,6 +1,7 @@
 "use client";
 
 import { auth } from "./../../firebaseClient";
+
 import { signInWithEmailAndPassword } from "firebase/auth";
 import React, { ChangeEvent, FormEvent, useState } from "react";
 import Link from "next/link";
